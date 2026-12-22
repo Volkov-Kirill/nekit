@@ -1,0 +1,152 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F5652C-975B-4488-A6C1-EFEA4BFCF0E1}|shoes_shop\\shoes_shop.csproj|c:\\users\\cerbek\\desktop\\bd\\shoes_shop\\shoes_shop\\productdetailpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F5652C-975B-4488-A6C1-EFEA4BFCF0E1}|shoes_shop\\shoes_shop.csproj|solutionrelative:shoes_shop\\productdetailpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F5652C-975B-4488-A6C1-EFEA4BFCF0E1}|shoes_shop\\shoes_shop.csproj|C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\productdetailpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F2F5652C-975B-4488-A6C1-EFEA4BFCF0E1}|shoes_shop\\shoes_shop.csproj|solutionrelative:shoes_shop\\productdetailpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F5652C-975B-4488-A6C1-EFEA4BFCF0E1}|shoes_shop\\shoes_shop.csproj|C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\orderspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F5652C-975B-4488-A6C1-EFEA4BFCF0E1}|shoes_shop\\shoes_shop.csproj|solutionrelative:shoes_shop\\orderspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F5652C-975B-4488-A6C1-EFEA4BFCF0E1}|shoes_shop\\shoes_shop.csproj|C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F5652C-975B-4488-A6C1-EFEA4BFCF0E1}|shoes_shop\\shoes_shop.csproj|solutionrelative:shoes_shop\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F5652C-975B-4488-A6C1-EFEA4BFCF0E1}|shoes_shop\\shoes_shop.csproj|C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F5652C-975B-4488-A6C1-EFEA4BFCF0E1}|shoes_shop\\shoes_shop.csproj|solutionrelative:shoes_shop\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F5652C-975B-4488-A6C1-EFEA4BFCF0E1}|shoes_shop\\shoes_shop.csproj|C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F5652C-975B-4488-A6C1-EFEA4BFCF0E1}|shoes_shop\\shoes_shop.csproj|solutionrelative:shoes_shop\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F5652C-975B-4488-A6C1-EFEA4BFCF0E1}|shoes_shop\\shoes_shop.csproj|C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\catalogpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F5652C-975B-4488-A6C1-EFEA4BFCF0E1}|shoes_shop\\shoes_shop.csproj|solutionrelative:shoes_shop\\catalogpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F5652C-975B-4488-A6C1-EFEA4BFCF0E1}|shoes_shop\\shoes_shop.csproj|C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\cartpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F5652C-975B-4488-A6C1-EFEA4BFCF0E1}|shoes_shop\\shoes_shop.csproj|solutionrelative:shoes_shop\\cartpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductDetailPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\ProductDetailPage.xaml.cs",
+              "RelativeDocumentMoniker": "shoes_shop\\ProductDetailPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\ProductDetailPage.xaml.cs",
+              "RelativeToolTip": "shoes_shop\\ProductDetailPage.xaml.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAwwA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:06:04.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductDetailPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\ProductDetailPage.xaml",
+              "RelativeDocumentMoniker": "shoes_shop\\ProductDetailPage.xaml",
+              "ToolTip": "C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\ProductDetailPage.xaml",
+              "RelativeToolTip": "shoes_shop\\ProductDetailPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-22T13:06:02.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrdersPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\OrdersPage.xaml.cs",
+              "RelativeDocumentMoniker": "shoes_shop\\OrdersPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\OrdersPage.xaml.cs",
+              "RelativeToolTip": "shoes_shop\\OrdersPage.xaml.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAowHcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:05:32.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "shoes_shop\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\MainWindow.xaml.cs",
+              "RelativeToolTip": "shoes_shop\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAzwCIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:04:16.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "shoes_shop\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\LoginPage.xaml.cs",
+              "RelativeToolTip": "shoes_shop\\LoginPage.xaml.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAowFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:03:42.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DbHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\DbHelper.cs",
+              "RelativeDocumentMoniker": "shoes_shop\\DbHelper.cs",
+              "ToolTip": "C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\DbHelper.cs",
+              "RelativeToolTip": "shoes_shop\\DbHelper.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwC8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T12:44:52.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CatalogPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\CatalogPage.xaml.cs",
+              "RelativeDocumentMoniker": "shoes_shop\\CatalogPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\CatalogPage.xaml.cs",
+              "RelativeToolTip": "shoes_shop\\CatalogPage.xaml.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:02:57.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CartPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\CartPage.xaml.cs",
+              "RelativeDocumentMoniker": "shoes_shop\\CartPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Cerbek\\Desktop\\bd\\shoes_shop\\shoes_shop\\CartPage.xaml.cs",
+              "RelativeToolTip": "shoes_shop\\CartPage.xaml.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAowIkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:02:06.675Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
